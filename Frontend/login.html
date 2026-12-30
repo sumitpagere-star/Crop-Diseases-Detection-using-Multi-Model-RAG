@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07120d">
+  <title>CropCare | Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <main class="page-shell">
+    <section class="brand-panel" aria-labelledby="brand-title">
+      <a class="brand" href="#" aria-label="CropCare home">
+        <span class="brand-mark">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M14 34c0-12 8-21 20-24 2 12-3 22-13 27" />
+            <path d="M33 35c5-10 13-15 24-15-1 12-8 20-21 22" />
+            <path d="M22 44c7-8 16-13 28-16" />
+          </svg>
+        </span>
+        <span>CropCare</span>
+      </a>
+
+      <div class="hero-copy">
+        <span class="eyebrow"><span></span> Intelligent crop protection</span>
+        <h1 id="brand-title">Healthy crops.<br><em>Smarter decisions.</em></h1>
+        <p>Spot diseases early, understand your crop health, and protect every harvest with AI-powered insights.</p>
+      </div>
+
+      <div class="visual-stage" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="scan-ring"></div>
+        <div class="leaf leaf-one">
+          <svg viewBox="0 0 200 280">
+            <path d="M105 274C92 209 90 146 112 75" />
+            <path d="M109 92C72 83 45 58 31 24c45-1 78 18 91 55" />
+            <path d="M102 139c-39-4-69-24-89-60 45-5 80 11 99 48" />
+            <path d="M98 190c-35 1-64-13-87-43 41-10 75 1 98 31" />
+            <path d="M111 104c35-23 70-26 106-9-30 32-67 42-106 24" />
+            <path d="M106 153c35-20 69-20 102-1-32 29-68 36-105 15" />
+          </svg>
+        </div>
+        <div class="data-card data-card-one">
+          <span class="data-icon">✓</span>
+          <div><strong>Leaf health</strong><small>96% optimal</small></div>
+        </div>
+        <div class="data-card data-card-two">
+          <span class="pulse-dot"></span>
+          <div><strong>Live scan</strong><small>Analyzing image</small></div>
+        </div>
+      </div>
+
+      <div class="trust-row">
+        <div class="avatars">
+          <span>AR</span><span>SK</span><span>JM</span>
+        </div>
+        <p><strong>2,400+</strong> farmers growing smarter</p>
+      </div>
+    </section>
+
+    <section class="login-panel" aria-labelledby="login-title">
+      <div class="login-card">
+        <div class="mobile-brand">
+          <span class="brand-mark small">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M14 34c0-12 8-21 20-24 2 12-3 22-13 27" />
+              <path d="M33 35c5-10 13-15 24-15-1 12-8 20-21 22" />
+              <path d="M22 44c7-8 16-13 28-16" />
+            </svg>
+          </span>
+          <span>CropCare</span>
+        </div>
+
+        <div class="login-heading">
+          <span class="welcome-pill">Welcome back</span>
+          <h2 id="login-title">Sign in to your account</h2>
+          <p>Enter your details to continue to CropCare.</p>
+        </div>
+
+        <form id="login-form" novalidate>
+          <div class="field-group">
+            <label for="email">Email address</label>
+            <div class="input-wrap">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/>
+              </svg>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+              <span class="valid-icon">✓</span>
+            </div>
+            <small class="error-message" id="email-error"></small>
+          </div>
+
+          <div class="field-group">
+            <div class="label-row">
+              <label for="password">Password</label>
+              <a href="#" id="forgot-password">Forgot password?</a>
+            </div>
+            <div class="input-wrap">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+              </svg>
+              <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" minlength="6" required>
+              <button class="password-toggle" type="button" aria-label="Show password" aria-pressed="false">
+                <svg class="eye-open" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12"/><circle cx="12" cy="12" r="3"/>
+                </svg>
+                <svg class="eye-closed" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M3 3l18 18M10.6 6.2A10.7 10.7 0 0 1 12 6c6 0 10 6 10 6a18 18 0 0 1-2.1 2.7M6.6 6.6C3.6 8.3 2 12 2 12s4 6 10 6c1.5 0 2.8-.4 4-.9"/>
+                </svg>
+              </button>
+            </div>
+            <small class="error-message" id="password-error"></small>
+          </div>
+
+          <label class="remember-row">
+            <input id="remember" type="checkbox" checked>
+            <span class="custom-checkbox">
+              <svg viewBox="0 0 12 10" aria-hidden="true"><path d="m1 5 3 3 7-7"/></svg>
+            </span>
+            <span>Keep me signed in</span>
+          </label>
+
+          <button class="submit-button" type="submit">
+            <span class="button-text">Sign in</span>
+            <span class="button-loader" aria-hidden="true"></span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+
+          <div class="status-message" id="status-message" role="status" aria-live="polite"></div>
+        </form>
+
+        <div class="divider"><span>or continue with</span></div>
+
+        <div class="social-row">
+          <button type="button" class="social-button" data-provider="Google">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.6 12.2c0-.7-.1-1.5-.2-2.2H12v4h6c-.3 1.4-1.1 2.6-2.3 3.4v2.8h3.7c2.2-2 3.2-5 3.2-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.4-2.7l-3.7-2.8c-1 .7-2.3 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.5H2v2.9A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1A6.6 6.6 0 0 1 5.4 12c0-.7.1-1.4.4-2.1V7H2a11 11 0 0 0 0 10l3.8-2.9z"/><path fill="#EA4335" d="M12 5.4c1.7 0 3.2.6 4.4 1.7l3.2-3.2A10.8 10.8 0 0 0 12 1 11 11 0 0 0 2 7l3.8 2.9C6.7 7.3 9.1 5.4 12 5.4z"/></svg>
+            Google
+          </button>
+          <button type="button" class="social-button" data-provider="Apple">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.1 12.7c0-2.8 2.3-4.2 2.4-4.3a5.2 5.2 0 0 0-4.1-2.2c-1.7-.2-3.4 1-4.2 1-.9 0-2.2-1-3.6-1-1.9 0-3.7 1.1-4.7 2.8-2 3.5-.5 8.7 1.4 11.5.9 1.4 2 2.9 3.5 2.8 1.4-.1 1.9-.9 3.6-.9 1.6 0 2.1.9 3.6.9 1.5 0 2.5-1.4 3.4-2.8 1.1-1.6 1.5-3.1 1.5-3.2-.1 0-2.8-1.1-2.8-4.6zM14.6 4.4A5 5 0 0 0 15.8.8a5.1 5.1 0 0 0-3.4 1.7 4.7 4.7 0 0 0-1.2 3.5 4.2 4.2 0 0 0 3.4-1.6z"/></svg>
+            Apple
+          </button>
+        </div>
+
+        <p class="signup-copy">New to CropCare? <a href="#">Create an account</a></p>
+      </div>
+      <p class="legal-copy">By signing in, you agree to our <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.</p>
+    </section>
+  </main>
+
+  <div class="redirect-transition" id="redirect-transition" aria-hidden="true">
+    <div class="transition-orb orb-one"></div>
+    <div class="transition-orb orb-two"></div>
+    <div class="transition-content">
+      <div class="transition-logo">
+        <span class="transition-mark">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 34c0-12 8-21 20-24 2 12-3 22-13 27"/><path d="M33 35c5-10 13-15 24-15-1 12-8 20-21 22"/><path d="M22 44c7-8 16-13 28-16"/></svg>
+        </span>
+        <span>CropCare</span>
+      </div>
+      <div class="transition-loader" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+      <h2 id="transition-title">Preparing your farm dashboard</h2>
+      <p id="transition-message">Connecting your crop insights...</p>
+      <div class="transition-progress"><span id="transition-progress"></span></div>
+      <small id="transition-percent">0%</small>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>

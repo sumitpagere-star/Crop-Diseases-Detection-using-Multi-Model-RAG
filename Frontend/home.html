@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4f8f3">
+  <title>CropCare | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+  <div class="page-glow glow-one" aria-hidden="true"></div>
+  <div class="page-glow glow-two" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <button class="mobile-menu" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <a class="brand" href="#" data-nav="Home" aria-label="CropCare home">
+      <span class="brand-mark">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 34c0-12 8-21 20-24 2 12-3 22-13 27"/><path d="M33 35c5-10 13-15 24-15-1 12-8 20-21 22"/><path d="M22 44c7-8 16-13 28-16"/></svg>
+      </span>
+      <span><strong>CropCare</strong><small>Smart crop companion</small></span>
+    </a>
+
+    <div class="search-wrap">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg>
+      <input id="crop-search" type="search" placeholder="Search for crops, diseases..." autocomplete="off">
+      <kbd>⌘ K</kbd>
+      <div class="search-results" id="search-results" aria-live="polite"></div>
+    </div>
+
+    <div class="top-actions">
+      <button class="icon-button theme-toggle" type="button" aria-label="Switch to night theme" aria-pressed="false">
+        <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15.2A9 9 0 1 1 8.8 3a7 7 0 0 0 12.2 12.2z"/></svg>
+      </button>
+      <button class="icon-button notification-button" type="button" aria-label="Notifications">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg>
+        <span></span>
+      </button>
+      <button class="profile-button" type="button" data-nav="Profile">
+        <span class="profile-avatar">F</span>
+        <span class="profile-text"><strong>Farmer</strong><small>My account</small></span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+      </button>
+      <button class="icon-button logout-button" type="button" aria-label="Log out" title="Log out">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5H5v14h5M14 8l4 4-4 4M18 12H9"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-label">Workspace</div>
+    <nav class="side-nav" aria-label="Main navigation">
+      <button class="side-link active" type="button" data-nav="Home">
+        <span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/></svg></span>
+        <span>Home</span><i></i>
+      </button>
+      <button class="side-link" type="button" data-nav="Dashboard">
+        <span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg></span>
+        <span>Dashboard</span><i></i>
+      </button>
+      <button class="side-link" type="button" data-nav="Market Analysis">
+        <span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M3 3v18h18M7 16l4-5 3 3 6-8"/></svg></span>
+        <span>Market Analysis</span><i></i>
+      </button>
+      <button class="side-link" type="button" data-nav="Gov Schemes">
+        <span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M3 10h18M5 10v8M9 10v8M15 10v8M19 10v8M2 21h20M12 3l10 5H2z"/></svg></span>
+        <span>Gov Schemes</span><i></i>
+      </button>
+      <button class="side-link" type="button" data-nav="Community">
+        <span class="nav-icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2"/><path d="M3 20c0-4 2-6 6-6s6 2 6 6M15 15c3 0 5 2 5 5"/></svg></span>
+        <span>Community</span><i></i>
+      </button>
+      <button class="side-link" type="button" data-nav="Weather">
+        <span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .7-7.9A6 6 0 0 0 6.2 8.2 5 5 0 0 0 7 18z"/><path d="M7 21h10"/></svg></span>
+        <span>Weather</span><i></i>
+      </button>
+    </nav>
+
+    <div class="sidebar-card">
+      <div class="mini-sun"><span></span></div>
+      <strong>Good growing weather</strong>
+      <p>Clear skies and mild conditions for the next few hours.</p>
+      <button type="button" data-nav="Weather">View forecast <span>→</span></button>
+    </div>
+    <div class="sidebar-footer">
+      <span class="status-dot"></span>
+      <span>CropCare system online</span>
+    </div>
+  </aside>
+
+  <main class="main-content">
+    <section class="welcome-row reveal">
+      <div>
+        <span class="date-chip" id="date-chip">Today</span>
+        <h1>Welcome back, <em>Farmer!</em></h1>
+        <p>Let’s keep your crops healthy and your harvest growing stronger.</p>
+      </div>
+      <button class="quick-action" type="button" data-nav="Crop Disease">
+        <span><svg viewBox="0 0 24 24"><path d="M4 7h16v12H4z"/><circle cx="12" cy="13" r="3"/><path d="M8 7l1-3h6l1 3"/></svg></span>
+        <strong>Scan a crop</strong>
+        <small>AI disease detection</small>
+      </button>
+    </section>
+
+    <section class="stats-grid reveal delay-one">
+      <article class="stat-card">
+        <div class="stat-icon green"><svg viewBox="0 0 24 24"><path d="M12 21c-5-3-8-7-8-12 5 0 8 2 8 6 0-6 3-9 8-10 1 8-2 14-8 16z"/></svg></div>
+        <div><small>Crop health</small><strong>92%</strong><span class="trend up">↑ 4.2%</span></div>
+        <div class="mini-bars"><i></i><i></i><i></i><i></i><i></i></div>
+      </article>
+      <article class="stat-card">
+        <div class="stat-icon amber"><svg viewBox="0 0 24 24"><path d="M12 3v18M8 7h7a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h7"/></svg></div>
+        <div><small>Market price</small><strong>₹2,850</strong><span class="trend up">↑ 8.1%</span></div>
+        <div class="mini-bars amber-bars"><i></i><i></i><i></i><i></i><i></i></div>
+      </article>
+      <article class="stat-card">
+        <div class="stat-icon blue"><svg viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .7-7.9A6 6 0 0 0 6.2 8.2 5 5 0 0 0 7 18z"/></svg></div>
+        <div><small>Weather</small><strong>26°C</strong><span class="trend">Partly cloudy</span></div>
+        <div class="weather-glyph">☁</div>
+      </article>
+    </section>
+
+    <section class="dashboard-grid">
+      <article class="scan-card reveal delay-two">
+        <div class="card-heading">
+          <div>
+            <span class="section-kicker">AI crop scanner</span>
+            <h2>Check crop health</h2>
+          </div>
+          <span class="ai-pill"><i></i> AI powered</span>
+        </div>
+        <p class="card-description">Upload a clear photo of your crop leaf and get instant disease insights.</p>
+
+        <div class="upload-zone" id="upload-zone">
+          <input id="crop-image" type="file" accept="image/*" hidden>
+          <div class="upload-preview" id="upload-preview">
+            <div class="leaf-illustration">
+              <svg viewBox="0 0 180 180" aria-hidden="true"><path d="M35 139C47 84 78 49 139 25c5 69-24 112-93 122"/><path d="M45 133c27-28 52-51 83-91M69 106l-2-31M91 83l33-2M61 116l-26-5"/></svg>
+            </div>
+            <div class="scan-frame"><span></span></div>
+            <strong>Drop your crop image here</strong>
+            <small>or click to browse • JPG, PNG up to 10MB</small>
+          </div>
+          <div class="preview-image" id="preview-image" hidden>
+            <img id="preview-img" alt="Selected crop preview">
+            <div class="scanner-line"></div>
+          </div>
+        </div>
+        <div class="scan-actions">
+          <button class="choose-button" id="choose-image" type="button">
+            <svg viewBox="0 0 24 24"><path d="M4 7h16v12H4z"/><circle cx="12" cy="13" r="3"/><path d="M8 7l1-3h6l1 3"/></svg>
+            Choose image
+          </button>
+          <button class="analyze-button" id="analyze-button" type="button" disabled>
+            <svg viewBox="0 0 24 24"><path d="m12 2 2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2z"/></svg>
+            Analyze with AI
+          </button>
+        </div>
+        <div class="scan-status" id="scan-status" aria-live="polite"></div>
+      </article>
+
+      <article class="weather-card reveal delay-three">
+        <div class="card-heading">
+          <div>
+            <span class="section-kicker">Local forecast</span>
+            <h2>Weather outlook</h2>
+          </div>
+          <button class="more-button" type="button" data-nav="Weather" aria-label="Open weather">•••</button>
+        </div>
+        <div class="current-weather">
+          <div class="weather-sun"><span></span></div>
+          <div><strong>26°</strong><small>Partly cloudy</small></div>
+          <div class="weather-meta"><span>H: 29°</span><span>L: 18°</span></div>
+        </div>
+        <div class="chart-wrap">
+          <div class="chart-labels"><span>30°</span><span>25°</span><span>20°</span><span>15°</span></div>
+          <svg class="weather-chart" viewBox="0 0 440 155" preserveAspectRatio="none" aria-label="Five day temperature line chart">
+            <defs>
+              <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#42d27a" stop-opacity=".28"/>
+                <stop offset="1" stop-color="#42d27a" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <g class="grid-lines"><path d="M0 25H440M0 60H440M0 95H440M0 130H440"/></g>
+            <path class="area-path" d="M0 92 C55 64 75 58 110 64 S180 92 220 69 S286 33 330 49 S392 76 440 43 L440 155 L0 155Z"/>
+            <path class="line-path" d="M0 92 C55 64 75 58 110 64 S180 92 220 69 S286 33 330 49 S392 76 440 43"/>
+            <g class="chart-dots"><circle cx="0" cy="92" r="5"/><circle cx="110" cy="64" r="5"/><circle cx="220" cy="69" r="5"/><circle cx="330" cy="49" r="5"/><circle cx="440" cy="43" r="5"/></g>
+          </svg>
+          <div class="day-labels"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span></div>
+        </div>
+        <div class="forecast-summary">
+          <span><i class="rain-icon">💧</i><small>Rain</small><strong>10%</strong></span>
+          <span><i>💨</i><small>Wind</small><strong>12 km/h</strong></span>
+          <span><i>☀</i><small>UV index</small><strong>Moderate</strong></span>
+        </div>
+      </article>
+    </section>
+
+    <section class="bottom-grid">
+      <article class="tip-card reveal delay-three">
+        <div class="tip-icon">✦</div>
+        <div><span class="section-kicker">Daily crop tip</span><h3>Morning is the best time to inspect leaves.</h3><p>Look for spots, curling, or unusual color before the heat of the day.</p></div>
+        <button type="button" data-nav="Crop Disease">Explore tips <span>→</span></button>
+      </article>
+      <article class="scheme-card reveal delay-three">
+        <div class="scheme-badge">Gov</div>
+        <div><span class="section-kicker">Recommended scheme</span><h3>PM-KISAN support</h3><p>Check eligibility and current benefits for your farm.</p></div>
+        <button type="button" data-nav="Gov Schemes">View scheme <span>→</span></button>
+      </article>
+    </section>
+  </main>
+
+  <div class="selection-toast" id="selection-toast" role="status" aria-live="polite">
+    <span>✓</span><p><strong id="toast-title">Home selected</strong><small>Stay on this homepage — demo interaction</small></p>
+  </div>
+
+  <div class="sidebar-overlay" id="sidebar-overlay"></div>
+  <script src="home.js"></script>
+</body>
+</html>
