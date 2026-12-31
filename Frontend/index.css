@@ -380,19 +380,26 @@ a {
   min-height: 100vh;
   padding: 48px clamp(28px, 6vw, 92px) 28px;
   background:
-    radial-gradient(circle at 100% 0, rgba(69, 212, 131, .08), transparent 30%),
-    #f8faf7;
+    radial-gradient(circle at 100% 0, rgba(69, 212, 131, .08), transparent 30%), #f8faf7;
 }
 
 .login-card {
   width: min(100%, 430px);
   padding: 42px;
   border: 1px solid rgba(24, 54, 37, .07);
-  border-radius: 26px;
+  border-radius: 50px;
   background: rgba(255, 255, 255, .91);
   box-shadow: 0 24px 70px rgba(34, 62, 45, .09);
   backdrop-filter: blur(18px);
-  animation: card-in .7s cubic-bezier(.22, 1, .36, 1) both;
+  cursor: pointer; 
+  will-change: transform; 
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.login-card:hover {
+  transform: scale(1.01);
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.22);
 }
 
 .mobile-brand {
@@ -831,7 +838,7 @@ a {
   border: 1px solid rgba(126, 240, 173, .08);
   border-radius: 50%;
   box-shadow: 0 0 0 90px rgba(126, 240, 173, .025), 0 0 0 180px rgba(126, 240, 173, .015);
-  animation: transition-ring 1.5s ease-in-out both;
+  animation: transition-ring 3S.5s ease-in-out both;
 }
 
 .transition-orb {
