@@ -831,7 +831,7 @@ a {
   border: 1px solid rgba(126, 240, 173, .08);
   border-radius: 50%;
   box-shadow: 0 0 0 90px rgba(126, 240, 173, .025), 0 0 0 180px rgba(126, 240, 173, .015);
-  animation: transition-ring 3.5s ease-in-out both;
+  animation: transition-ring 1.5s ease-in-out both;
 }
 
 .transition-orb {
